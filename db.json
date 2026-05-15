@@ -1,0 +1,364 @@
+{
+  "users": [
+    {
+      "email": "test@gmail.com",
+      "password": "abc12*"
+    },
+    {
+      "email": "test1@gmail.com",
+      "password": "abc12**"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "ring",
+      "price": 120,
+      "quantity": 25,
+      "image": "images/WhatsApp Image 2026-03-31 at 1.07.59 PM.jpeg"
+    },
+    {
+      "id": 2,
+      "title": "necklace",
+      "price": 200,
+      "quantity": 40,
+      "image": "images/WhatsApp Image 2026-03-31 at 1.08.41 PM.jpeg"
+    },
+    {
+      "id": 3,
+      "title": "bracelet",
+      "price": 95,
+      "quantity": 30,
+      "image": "images/WhatsApp Image 2026-03-31 at 1.09.03 PM.jpeg"
+    },
+    {
+      "id": 4,
+      "title": "earring",
+      "price": 150,
+      "quantity": 20,
+      "image": "images/WhatsApp Image 2026-03-31 at 1.42.38 PM.jpeg"
+    },
+    {
+      "id": 5,
+      "title": "anklet",
+      "price": 180,
+      "quantity": 35,
+      "image": "images/WhatsApp Image 2026-03-31 at 1.09.38 PM.jpeg"
+    },
+    {
+      "id": 6,
+      "title": "choker",
+      "price": 220,
+      "quantity": 15,
+      "image": "images/WhatsApp Image 2026-03-31 at 1.43.20 PM.jpeg"
+    },
+    {
+      "id": 7,
+      "title": "bangle",
+      "price": 130,
+      "quantity": 50,
+      "image": "images/WhatsApp Image 2026-03-31 at 3.10.11 PM.jpeg"
+    },
+    {
+      "id": 8,
+      "title": "chain",
+      "price": 170,
+      "quantity": 45,
+      "image": "images/WhatsApp Image 2026-03-31 at 3.10.44 PM.jpeg"
+    },
+    {
+      "id": 9,
+      "title": "stud",
+      "price": 90,
+      "quantity": 60,
+      "image": "images/WhatsApp Image 2026-03-31 at 3.11.09 PM.jpeg"
+    },
+    {
+      "id": 10,
+      "title": "set",
+      "price": 250,
+      "quantity": 10,
+      "image": "images/WhatsApp Image 2026-04-05 at 10.26.16 AM.jpeg"
+    },
+    {
+      "id": 11,
+      "title": "gold",
+      "price": 210,
+      "quantity": 22,
+      "image": "images/WhatsApp Image 2026-04-05 at 10.31.40 AM.jpeg"
+    },
+    {
+      "id": 12,
+      "title": "silver",
+      "price": 140,
+      "quantity": 55,
+      "image": "images/WhatsApp Image 2026-04-06 at 1.40.29 PM.jpeg"
+    },
+    {
+      "id": 13,
+      "title": "pearl",
+      "price": 190,
+      "quantity": 33,
+      "image": "images/WhatsApp Image 2026-04-06 at 1.41.16 PM.jpeg"
+    },
+    {
+      "id": 14,
+      "title": "diamond",
+      "price": 250,
+      "quantity": 12,
+      "image": "images/WhatsApp Image 2026-04-06 at 1.43.27 PM.jpeg"
+    },
+    {
+      "id": 15,
+      "title": "beads",
+      "price": 85,
+      "quantity": 70,
+      "image": "images/WhatsApp Image 2026-04-08 at 3.16.25 PM.jpeg"
+    },
+    {
+      "id": 16,
+      "title": "locket",
+      "price": 160,
+      "quantity": 44,
+      "image": "images/WhatsApp Image 2026-04-08 at 3.16.48 PM.jpeg"
+    },
+    {
+      "id": 17,
+      "title": "clip",
+      "price": 100,
+      "quantity": 65,
+      "image": "images/WhatsApp Image 2026-04-08 at 3.18.05 PM.jpeg"
+    },
+    {
+      "id": 18,
+      "title": "pin",
+      "price": 110,
+      "quantity": 48,
+      "image": "images/WhatsApp Image 2026-04-08 at 3.22.59 PM.jpeg"
+    },
+    {
+      "id": 19,
+      "title": "cuff",
+      "price": 175,
+      "quantity": 27,
+      "image": "images/WhatsApp Image 2026-04-09 at 1.15.57 PM.jpeg"
+    },
+    {
+      "id": 20,
+      "title": "loop",
+      "price": 145,
+      "quantity": 38,
+      "image": "images/WhatsApp Image 2026-04-09 at 1.16.42 PM.jpeg"
+    },
+    {
+      "id": 21,
+      "title": "drop",
+      "price": 135,
+      "quantity": 29,
+      "image": "images/WhatsApp Image 2026-04-09 at 12.45.05 PM.jpeg"
+    },
+    {
+      "id": 22,
+      "title": "shine",
+      "price": 200,
+      "quantity": 19,
+      "image": "images/WhatsApp Image 2026-04-09 at 12.49.41 PM.jpeg"
+    },
+    {
+      "id": 23,
+      "title": "twist",
+      "price": 155,
+      "quantity": 41,
+      "image": "images/WhatsApp Image 2026-04-12 at 3.49.38 PM.jpeg"
+    },
+    {
+      "id": 24,
+      "title": "glow",
+      "price": 180,
+      "quantity": 23,
+      "image": "images/WhatsApp Image 2026-04-14 at 4.12.36 PM.jpeg"
+    },
+    {
+      "id": 25,
+      "title": "mini",
+      "price": 90,
+      "quantity": 60,
+      "image": "images/WhatsApp Image 2026-04-14 at 4.12.37 PM.jpeg"
+    },
+    {
+      "id": 26,
+      "title": "star",
+      "price": 125,
+      "quantity": 37,
+      "image": "images/WhatsApp Image 2026-04-14 at 4.15.54 PM (1).jpeg"
+    },
+    {
+      "id": 27,
+      "title": "moon",
+      "price": 140,
+      "quantity": 52,
+      "image": "images/WhatsApp Image 2026-04-14 at 4.15.54 PM.jpeg"
+    },
+    {
+      "id": 28,
+      "title": "rose",
+      "price": 120,
+      "quantity": 35,
+      "image": "images/"
+    },
+    {
+      "id": 29,
+      "title": "goldy",
+      "price": 210,
+      "quantity": 20,
+      "image": "images/"
+    },
+    {
+      "id": 30,
+      "title": "bella",
+      "price": 95,
+      "quantity": 50,
+      "image": "images/"
+    },
+    {
+      "id": 31,
+      "title": "luna",
+      "price": 180,
+      "quantity": 22,
+      "image": "images/"
+    },
+    {
+      "id": 32,
+      "title": "shine",
+      "price": 150,
+      "quantity": 40,
+      "image": "images/"
+    },
+    {
+      "id": 33,
+      "title": "glam",
+      "price": 130,
+      "quantity": 60,
+      "image": "images/"
+    },
+    {
+      "id": 34,
+      "title": "pearl",
+      "price": 200,
+      "quantity": 15,
+      "image": "images/"
+    },
+    {
+      "id": 35,
+      "title": "daisy",
+      "price": 110,
+      "quantity": 55,
+      "image": "images/"
+    },
+    {
+      "id": 36,
+      "title": "ruby",
+      "price": 240,
+      "quantity": 10,
+      "image": "images/"
+    },
+    {
+      "id": 37,
+      "title": "ivy",
+      "price": 85,
+      "quantity": 70,
+      "image": "images/"
+    },
+    {
+      "id": 38,
+      "title": "flora",
+      "price": 175,
+      "quantity": 33,
+      "image": "images/"
+    },
+    {
+      "id": 39,
+      "title": "zara",
+      "price": 160,
+      "quantity": 28,
+      "image": "images/"
+    },
+    {
+      "id": 40,
+      "title": "nora",
+      "price": 140,
+      "quantity": 45,
+      "image": "images/"
+    },
+    {
+      "id": 41,
+      "title": "amira",
+      "price": 220,
+      "quantity": 18,
+      "image": "images/"
+    },
+    {
+      "id": 42,
+      "title": "lily",
+      "price": 100,
+      "quantity": 65,
+      "image": "images/"
+    },
+    {
+      "id": 43,
+      "title": "noor",
+      "price": 155,
+      "quantity": 30,
+      "image": "images/"
+    },
+    {
+      "id": 44,
+      "title": "huda",
+      "price": 190,
+      "quantity": 25,
+      "image": "images/"
+    },
+    {
+      "id": 45,
+      "title": "tara",
+      "price": 135,
+      "quantity": 48,
+      "image": "images/"
+    },
+    {
+      "id": 46,
+      "title": "sara",
+      "price": 170,
+      "quantity": 38,
+      "image": "images/"
+    },
+    {
+      "id": 47,
+      "title": "maya",
+      "price": 145,
+      "quantity": 42,
+      "image": "images/"
+    },
+    {
+      "id": 48,
+      "title": "dina",
+      "price": 125,
+      "quantity": 53,
+      "image": "images/"
+    },
+    {
+      "id": 49,
+      "title": "reem",
+      "price": 180,
+      "quantity": 21,
+      "image": "images/"
+    },
+    {
+      "id": 50,
+      "title": "jana",
+      "price": 200,
+      "quantity": 17,
+      "image": "images/"
+    }
+  ]
+}

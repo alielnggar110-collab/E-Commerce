@@ -1,0 +1,142 @@
+<div class="max-w-6xl mx-auto px-4 py-8 dark:bg-[#292929] dark:text-slate-200">
+  <h1 class="text-3xl dark:text-slate-200 font-bold text-gray-800 mb-8">Shopping Cart</h1>
+
+  <!-- حالة لو الكارت فاضي -->
+  @if (cartItems.length === 0) {
+    <div class="bg-white rounded-xl shadow p-16 text-center">
+      <i
+        class="fa-solid fa-cart-shopping text-7xl text-gray-200 mb-6 block"
+      ></i>
+      <h2 class="text-2xl text-gray-500 mb-6">Your cart is empty!</h2>
+      <a
+        routerLink="/products"
+        class="inline-block bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition font-semibold"
+      >
+        Go Shopping
+      </a>
+    </div>
+  }
+
+  <!-- حالة لو في منتجات -->
+  @if (cartItems.length > 0) {
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 dark:bg-[#292929] dark:text-slate-200">
+      <!-- العمود الأيسر: قائمة المنتجات -->
+      <div class="lg:col-span-2 space-y-4 ">
+        @for (item of cartItems; track item.productId) {
+          <div
+            class="dark:bg-[#292929] dark:text-slate-200 dark:border-0 bg-white rounded-xl shadow-md p-4 flex flex-col sm:flex-row items-center gap-4 border border-gray-100"
+          >
+            <!-- صورة المنتج -->
+            <img
+              [src]="item.image"
+              [alt]="item.title"
+              class="w-full sm:w-32 h-32 object-cover rounded-lg"
+            />
+
+            <!-- تفاصيل المنتج -->
+            <div class="flex-1 w-full text-center sm:text-left dark:bg-[#292929] dark:text-slate-200">
+              <h3 class="text-lg font-semibold text-gray-800">
+                {{ item.title }}
+              </h3>
+              <p class="text-gray-400 text-sm mt-1">
+                Product ID: #{{ item.productId }}
+              </p>
+              <p class="text-xl font-bold text-green-600 mt-2">
+                {{ item.price }} EGP
+              </p>
+            </div>
+
+            <!-- أزرار التحكم -->
+            <div
+              class="dark:bg-[#292929] dark:text-slate-200 flex items-center justify-between sm:flex-col sm:items-end sm:justify-between h-full w-full sm:w-auto gap-4"
+            >
+              <!-- زرار الحذف -->
+              <button
+                (click)="removeProduct(item.productId)"
+                class="text-red-400 hover:text-red-600 transition text-lg dark:bg-[#292929] dark:text-slate-200"
+                title="Remove Item"
+              >
+                <i class="fa-solid fa-trash-can"></i>
+              </button>
+
+              <!-- أزرار الكمية -->
+              <div
+                class="flex items-center border border-gray-300 rounded-lg overflow-hidden dark:bg-[#292929] dark:text-slate-200"
+              >
+                <button
+                  (click)="decreaseQuantity(item.productId)"
+                  class="dark:bg-[#292929] dark:text-slate-200 px-4 py-2 bg-gray-50 hover:bg-gray-200 transition font-bold text-gray-700"
+                >
+                  -
+                </button>
+                <span
+                  class="px-5 py-2 font-semibold bg-white text-gray-800 min-w-[50px] text-center"
+                >
+                  {{ item.quantity }}
+                </span>
+                <button
+                  (click)="increaseQuantity(item.productId)"
+                  class="px-4 py-2 bg-gray-50 hover:bg-gray-200 transition font-bold text-gray-700"
+                >
+                  +
+                </button>
+              </div>
+            </div>
+          </div>
+        }
+      </div>
+
+
+      <div>
+        <button
+          (click)="clearAllItems()"
+          class="w-full mb-5 bg-red-500 text-white py-3 rounded-lg font-bold text-lg hover:bg-red-600 transition border-2 border-red-500"
+        >
+          Clear Cart
+        </button>
+
+      <!-- العمود الأيمن: ملخص الطلب والفاتورة -->
+      <div class="lg:col-span-1 dark:bg-[#292929] dark:text-slate-200">
+        <div
+          class="bg-white rounded-xl shadow-md  sticky top-8 border border-gray-100 dark:bg-[#292929] dark:text-slate-200 dark:border-0"
+        >
+          <h2 class="text-xl font-bold border-b border-gray-200 pb-4 mb-6">
+            Order Summary
+          </h2>
+
+          <div class="space-y-3 text-gray-600 dark:bg-[#292929] dark:text-slate-200">
+            <div class="flex justify-between">
+              <span>Items ({{ cartItems.length }})</span>
+              <span>{{ getTotalPrice() }} EGP</span>
+            </div>
+            <div class="flex justify-between dark:bg-[#292929] dark:text-slate-200">
+              <span>Shipping</span>
+              <span class="text-green-600 font-semibold">Free</span>
+            </div>
+          </div>
+
+          <div class="border-t border-gray-200 mt-6 pt-6 dark:bg-[#292929] dark:text-slate-200">
+            <div class="flex justify-between text-2xl font-bold text-gray-900 dark:bg-[#292929] dark:text-slate-200">
+              <span>Total</span>
+              <span>{{ getTotalPrice() }} EGP</span>
+            </div>
+          </div>
+
+          <button [routerLink]="['/address',cartItems]"
+            class="dark:bg-[#292929] dark:text-slate-200 w-full mt-8 bg-green-600 text-white py-4 rounded-lg font-bold text-lg hover:bg-green-700 duration-300 transition-transform hover:scale-[1.02] active:scale-95"
+          >
+            Proceed to Checkout
+          </button>
+
+          <a
+            routerLink="/products"
+            class="block text-center mt-4 text-blue-600 hover:underline font-medium"
+          >
+            Continue Shopping
+          </a>
+        </div>
+      </div>
+    </div>
+          </div>
+  }
+</div>

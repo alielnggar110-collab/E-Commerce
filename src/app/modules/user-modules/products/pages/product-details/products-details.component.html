@@ -1,0 +1,18 @@
+<section class="min-h-screen items-center justify-between mt-8 md:mt-30 px-4 md:px-8 lg:px-32 gap-5 bg-[#292929] text-slate-200">
+  <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+    <div class="md:col-span-4 product bg-[#1a1a1a] text-slate-200 p-4 rounded-lg">
+      <img [src]="product.image" class="w-full max-w-md mx-auto transform duration-400 hover:shadow-gray-950 hover:shadow-lg rounded-lg object-cover hover:scale-[1.1]" alt="{{ product.name }}" />
+    </div>
+    <div class="md:col-span-8 mt-10 bg-[#1a1a1a] text-slate-200 p-6 rounded-lg">
+      <h1 class="text-3xl md:text-4xl font-bold">{{ product.name }}</h1>
+      <div class="flex justify-between my-4 px-4 bg-gray-800 p-4 rounded-lg">
+        <span class="text-2xl font-bold text-green-400">{{ product.price }} EGP</span>
+      </div>
+       <button (click)="addToMyCart()"  
+          class="text-white bg-green-600 hover:opacity-100 py-3 px-6 w-full md:w-auto cursor-pointer rounded hover:bg-green-700 transition-all duration-400 hover:-translate-y-1.5 font-semibold"
+        >
+          Add To Cart
+        </button>
+    </div>
+  </div>
+</section>

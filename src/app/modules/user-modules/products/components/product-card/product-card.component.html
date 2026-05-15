@@ -1,0 +1,17 @@
+<div class=" product shadow-lg rounded-lg transform duration-300  hover:shadow-gray-950 hover:dark:shadow-gray-50  cursor-pointer group  my-5 overflow-hidden p-5 hover:scale-[1.1] dark:bg-[#292929] dark:text-slate-200">
+     <a [routerLink]="['/product-details', product.id]" class="product block  rounded-lg overflow-hidden cursor-pointer hover:shadow-lg transition-shadow dark:bg-[#292929] dark:text-slate-200">    
+        <img [src]="product.image" class="rounded-lg w-full h-80 object-cover  duration-300" alt="">
+        <h4 class="text-main">{{product.name}}</h4>
+        <h1 class="text-2xl  line-clamp-1 font-bold">{{product.title}}</h1>
+        <div class="flex justify-between my-4 px-4 dark:bg-[#292929] dark:text-slate-200 ">
+            <span class="text-main">{{product.price}}EGP</span>
+            <span>
+                <i class="fa-solid fa-star"></i>
+                {{product.quantity}}
+            </span>
+        </div>
+    </a>
+    <button (click)="addToMyCart()"  class="btn text-white bg-green-600 group-hover:opacity-100 group-hover:translate-y-0 px-5 py-3 w-full cursor-pointer rounded hover:bg-green-600/80 transition-all opacity-0 duration-75 translate-y-full">
+         Add To Cart
+        </button>
+</div>

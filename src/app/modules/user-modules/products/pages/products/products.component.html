@@ -1,0 +1,10 @@
+<section class="my-5 dark:bg-[#292929] dark:text-slate-200 ">
+  <div
+    class=" dark:bg-[#292929] dark:text-slate-200 grid shadow-lg rounded-lg transform duration-300 group sm:grid-cols-2 lg:grid-cols-3 gap-2 md:grid-cols-3 xl:grid-cols-6"
+  >
+    @for (product of products; track $index) {
+      <product-card [product]="product"></product-card>
+    }
+  </div>
+</section>
+ 
