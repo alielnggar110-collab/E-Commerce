@@ -6,4 +6,6 @@
 ##### Styling: SASS / Tailwind.
 
 # Live Server:
-##### You can view the live website right now: [https://Accessories E-Commerce.netlify.app.](https://helpful-kangaroo-10b094.netlify.app/home)
+##### You can view the live website right now:[ mellifluous-gaufre-b8388e.netlify.app](https://mellifluous-gaufre-b8388e.netlify.app/home)
+
+
