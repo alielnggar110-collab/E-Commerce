@@ -6,6 +6,8 @@
 ##### Styling: SASS / Tailwind.
 
 # Live Server:
-##### You can view the live website right now:[ mellifluous-gaufre-b8388e.netlify.app](https://mellifluous-gaufre-b8388e.netlify.app/home)
+##### You can view the live website right now:mellifluous-gaufre-b8388e.netlify.app
+
+[ mellifluous-gaufre-b8388e.netlify.app](https://mellifluous-gaufre-b8388e.netlify.app/home)
 
 
